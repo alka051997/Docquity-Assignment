@@ -1,1 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
+body{
+      font-family: Manrope;
+}
+.f-16{
+    font-size: 16px !important;
+}
+.f-24{
+    font-size: 24px !important;
+}
+.f-18{
+     font-size: 18px;
+}
+@media (max-width: 767px) {
+  .card img{
+   width: 100% !important;
+    height: 100% !important;
+  }
+}

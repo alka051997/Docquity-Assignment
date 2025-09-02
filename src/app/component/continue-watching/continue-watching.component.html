@@ -1,0 +1,25 @@
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="f-18">Continue watching</h5>
+  <button class="btn btn-outline-dark btn-sm">View all</button>
+</div>
+
+<div class="row">
+  <div class="col-12 col-md-3 mb-3" *ngFor="let video of videos">
+    <div class="card border-0 shadow-sm h-100">
+      
+      <!-- Thumbnail -->
+      <div class="position-relative">
+        <img [src]="video.image" class="card-img-top card-top" alt="video">
+        <span class="badge bg-dark position-absolute bottom-0 end-0 m-2">{{ video.duration }}</span>
+      </div>
+
+      <!-- Body -->
+         <div class="card-body p-2">
+        <h6 class="card-title fw-bold small title_b">{{ video.title }}</h6>
+      </div>
+       <div _ngcontent-ng-c3828522058="" class="px-3 py-2 d-flex justify-content-between text-muted mt-2 custom_soc">
+        <span _ngcontent-ng-c3828522058="">by {{ video.author }} &nbsp;<svg _ngcontent-ng-c3828522058="" width="4" height="4" viewBox="0 0 4 4" fill="none" xmlns="http://www.w3.org/2000/svg"><circle _ngcontent-ng-c3828522058="" cx="2" cy="2" r="2" fill="#A4A4A4"></circle></svg> &nbsp; {{ video.timeLeft }}</span></div>
+    
+    </div>
+  </div>
+</div>

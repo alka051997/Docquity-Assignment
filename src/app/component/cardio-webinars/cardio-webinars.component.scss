@@ -1,0 +1,102 @@
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card img {
+  height: 160px;
+  object-fit: cover;
+}
+
+.badge {
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+.card-title {
+  font-size: 14px;
+}
+.card-img1{
+height: 200px;
+}
+.title_b{
+  font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+}
+.icon_img{
+  width: 24px !important;
+    height: 24px !important;
+}
+.test{
+  font-family: Manrope;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+.cc_border{
+      max-width: 400px;
+    border-radius: 8px !important;
+    background: linear-gradient(180deg, #FFD8BD -222.79%, #FFFFFF 130.15%);
+    padding: 0px !important;
+    margin-bottom: 20px;
+}
+.title_task{
+  font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 10px;
+    leading-trim: NONE;
+    line-height: 14px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #737171;
+}
+.title_dec{
+      max-width: 250px;
+    font-family: Manrope;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0px;
+    color: #444242;
+    margin-top: 1px;
+}
+.glive{
+      width: 360;
+    height: 68;
+    top: 248px;
+    justify-content: space-between;
+    angle: 0 deg;
+    opacity: 1;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    background: #D9F4F9;
+    font-family: monorope;
+}
+.class1{
+  margin-top: 3rem !important;
+}
+.custbg{
+    height: 32px !important;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 10px;
+    border-radius: -24px;
+    padding-top: 0px;
+    padding-right: 6px;
+    padding-bottom: 3px;
+    padding-left: 6px;
+    background: #FFEFE1;
+}

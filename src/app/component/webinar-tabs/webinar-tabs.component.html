@@ -1,0 +1,37 @@
+<div class="container mt-4">
+  <h5 class="mb-3 f-24 fw-medium line-height">Webinar</h5>
+
+  <!-- Tabs -->
+  <ul class="nav nav-tabs border-0">
+    <li class="nav-item">
+      <a class="nav-link f-16"
+         [class.active]="activeTab === 'for-you'"
+         (click)="setTab('for-you')">For you</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link f-16"
+         [class.active]="activeTab === 'live'"
+         (click)="setTab('live')">Live</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link f-16"
+         [class.active]="activeTab === 'upcoming'"
+         (click)="setTab('upcoming')">Upcoming</a>
+    </li>
+  </ul>
+
+  <hr class="mt-0" />
+
+  <!-- Tab Content -->
+  <div class="mt-3">
+    <div *ngIf="activeTab === 'for-you'">
+      <p>Showing webinars curated for you.</p>
+    </div>
+    <div *ngIf="activeTab === 'live'">
+      <p>Showing live webinars.</p>
+    </div>
+    <div *ngIf="activeTab === 'upcoming'">
+      <p>Showing upcoming webinars.</p>
+    </div>
+  </div>
+</div>

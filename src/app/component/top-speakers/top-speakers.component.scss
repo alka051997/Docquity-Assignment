@@ -1,0 +1,28 @@
+.speaker-card {
+  background: linear-gradient(to bottom, #fff5f5, #fff);
+}
+.object-fit-cover {
+  object-fit: cover;
+}
+.speaker-card{
+  font-family: Manrope;
+}
+@media (min-width: 992px) {
+    .col-lg-2 {
+        flex: 0 0 auto;
+        width: 16.66666667%;
+       width: 227px;
+        height: 184px;
+        opacity: 1;
+        border-width: 1px;
+        border-radius: 12px;
+    }
+}
+.red-cir{
+  border: 3px solid #E2504B !important;
+    padding: 2px;
+}
+.stylele{
+  top: 58px !important;
+    left: 8px !important;
+}

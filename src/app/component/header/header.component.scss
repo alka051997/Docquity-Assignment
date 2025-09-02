@@ -1,0 +1,62 @@
+.search{
+    width: 338px;
+    height: 52px;
+    justify-content: space-between;
+    angle: 0 deg;
+    opacity: 1;
+    top: 334px;
+    left: 307px;
+    border-width: 1px;
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid #929090;
+    background: #EFEFEF;
+}
+.input-01{
+    background: #EFEFEF;
+    top: -10px;
+    border: none;
+}
+::placeholder{
+    font-family: Manrope;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 20px;
+letter-spacing: -0.3%;
+
+}
+a{
+    font-family: Manrope;
+}
+.post{
+    width: 105px !important;
+    height: 44px !important;
+    opacity: 1;
+    top: 338px;
+    left: 1129px;
+    gap: 8px;
+    border-radius: 92px;
+    /* padding-top: 16px; */
+    padding-right: 8px;
+    /* padding-bottom: 16px; */
+    padding-left: 8px;
+    font-family: Manrope;
+    font-weight: 700;
+}
+.nav-height{
+       height: 72px !important;
+    padding-top: 0px;
+}
+.no-mobile-only{
+    display: none;
+  }
+@media (min-width: 768px) {
+  .mobile-only {
+    display: none !important;
+  }
+  .no-mobile-only{
+    display: block;
+  }
+}
